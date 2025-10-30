@@ -1,4 +1,6 @@
 import { Button } from "./ui/button"
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faWhatsapp } from '@fortawesome/free-brands-svg-icons'
 
 
 export default function NavBar() {
@@ -19,7 +21,10 @@ export default function NavBar() {
                 </nav>
             </div>
             <div className="w-[20%] h-[100%] grid">
-                <Button className="place-self-center text-black bg-white font-bold rounded-3xl p-[5%]">CONTACT</Button>
+                <Button className="p-[1.5%] pl-[5%] pr-[5%] place-self-center text-black bg-white font-bold rounded-3xl cursor-pointer flex items-center gap-1">
+                    <FontAwesomeIcon icon={faWhatsapp} style={{ fontSize: "25px" }} />
+                    <h1 className="text-black text-base font-extrabold">CONTACT</h1>
+                </Button>
             </div>
         </header>
     )
